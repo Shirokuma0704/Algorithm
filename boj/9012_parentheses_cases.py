@@ -1,9 +1,10 @@
-"""백준 9012 검산용 케이스예요. 이 파일을 실행하면 9012_parentheses.py 를 케이스마다 따로 돌려서 비교해요.
+"""백준 9012 검산용 케이스예요. 이 파일을 실행하면 9012_parentheses.py (뒤에 c 를 붙이면 9012_parentheses.c) 를 케이스마다 따로 돌려서 비교해요.
 
-백준에 내는 건 9012_parentheses.py 하나뿐이에요. 이 파일은 내지 않아요 (˶ᵔ ᵕ ᵔ˶)
+백준에 내는 건 풀이 파일 하나뿐이에요. 이 파일은 내지 않아요 (˶ᵔ ᵕ ᵔ˶)
 
 실행:
     C:/Users/Beak/Desktop/Jungle/Algorithm/.venv/Scripts/python.exe boj/9012_parentheses_cases.py
+    C:/Users/Beak/Desktop/Jungle/Algorithm/.venv/Scripts/python.exe boj/9012_parentheses_cases.py c
 """
 import sys
 from pathlib import Path
@@ -29,11 +30,10 @@ import judge  # noqa: E402
 CASES = [
     ("형식 예시", "() YES, )( NO", "예시"),
     ("예제1", "(() NO", "예제"),
-    ("예제2", "(())( NO", "예제"),
-    ("케이스3", "", ""),
-    ("케이스4", "", ""),
-    ("케이스5", "", ""),
-]
+    ("예제2", "(())) NO", "예제"),
+    ("케이스3", "()()(() NO", ""),
+    ("케이스4", "((((((((((())))))))))) YES", ""),
+("케이스5", "(" * 25 + ")" * 25 + " YES", "NN줄"),]
 
 
 def to_io(script: str):
